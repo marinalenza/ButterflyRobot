@@ -4,6 +4,9 @@ Butterfly Robot
 
 ### December 2026
 
+- 23.12.2026:
+  - further work on embroidery
+  - study and review RTOS and robotics
 - 22.12.2026:
   - started embroidering the butterfly wings
 - 20.12.2026:
