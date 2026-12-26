@@ -4,6 +4,11 @@ Butterfly Robot
 
 ### December 2026
 
+- 26.12.2026:
+  - finished both wings
+  - tested with the wing: I need to make more stable wiring
+- 25.12.2026:
+  - more embroidery
 - 23.12.2026:
   - further work on embroidery
   - study and review RTOS and robotics
